@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bi-analytics-maintenance
-description: Maintain SigmaOS-bi-analytics (sigmaos): Maintain SigmaOS-bi-analytics implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-bi-analytics (sigmaos): Maintain SigmaOS-bi-analytics implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-bi-analytics Maintenance & Parity Skill
