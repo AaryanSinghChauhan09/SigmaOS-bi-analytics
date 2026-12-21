@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-bi-analytics
 - **Description:** CLI for sigmaos-bi-analytics
-- **Implementation:** Rust crate — 2 source file(s), ~414 LOC
+- **Implementation:** Rust — 2 source file(s), ~414 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 2
 - **Last commit:** docs(component): replace templated COMPONENT.toml description with real component description (2026-12-20)
