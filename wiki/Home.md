@@ -4,7 +4,7 @@ CLI for sigmaos-bi-analytics.
 
 ## Overview
 
-`SigmaOS-bi-analytics` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-bi-analytics` — CLI for sigmaos-bi-analytics. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
