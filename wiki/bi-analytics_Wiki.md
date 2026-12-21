@@ -1,6 +1,6 @@
 # SigmaOS-bi-analytics Component Wiki
 
-SigmaOS SigmaOS-bi-analytics component
+CLI for sigmaos-bi-analytics
 
 ## Overview
 
