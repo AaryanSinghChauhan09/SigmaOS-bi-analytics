@@ -1,10 +1,10 @@
 # SigmaOS-bi-analytics Component Wiki
 
-CLI for sigmaos-bi-analytics
+Business intelligence metrics and dashboards — count/sum/avg/min/max/group-by aggregations over JSON record datasets
 
 ## Overview
 
-SigmaOS-bi-analytics is a SigmaOS component. **Kind:** component · **Category:** sigmaos
+Business intelligence metrics and dashboards — count/sum/avg/min/max/group-by aggregations over JSON record datasets . **Kind:** component · **Category:** sigmaos
 
 **Provides:** `sigmaos-bi-analytics`
 

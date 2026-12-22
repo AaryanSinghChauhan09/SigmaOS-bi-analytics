@@ -1,10 +1,10 @@
 # SigmaOS-bi-analytics
 
-CLI for sigmaos-bi-analytics.
+Business intelligence metrics and dashboards — count/sum/avg/min/max/group-by aggregations over JSON record datasets.
 
 ## Overview
 
-`SigmaOS-bi-analytics` — CLI for sigmaos-bi-analytics. It follows the fleet-wide
+`SigmaOS-bi-analytics` — Business intelligence metrics and dashboards — count/sum/avg/min/max/group-by aggregations over JSON record datasets. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

@@ -1,6 +1,6 @@
 [component]
 name = "bi-analytics"
-description = "CLI for sigmaos-bi-analytics"
+description = "Business intelligence metrics and dashboards — count/sum/avg/min/max/group-by aggregations over JSON record datasets"
 id = "sigmaos-bi-analytics"
 kind = "component"
 license = "GPL-3.0-or-later"

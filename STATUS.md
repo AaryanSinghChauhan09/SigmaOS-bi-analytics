@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** CLI for sigmaos-bi-analytics
+- **Description:** Business intelligence metrics and dashboards — count/sum/avg/min/max/group-by aggregations over JSON record datasets
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `bi-analytics` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
