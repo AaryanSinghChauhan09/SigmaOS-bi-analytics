@@ -6,7 +6,7 @@ CLI for sigmaos-bi-analytics
 
 SigmaOS-bi-analytics is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-bi-analytics`
 
 **Depends on:** (none)
 
