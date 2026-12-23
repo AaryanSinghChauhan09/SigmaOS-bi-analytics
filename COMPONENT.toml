@@ -1,5 +1,5 @@
 [component]
-name = "bi-analytics"
+name = "SigmaOS-bi-analytics"
 description = "Business intelligence metrics and dashboards — count/sum/avg/min/max/group-by aggregations over JSON record datasets"
 id = "sigmaos-bi-analytics"
 kind = "component"
